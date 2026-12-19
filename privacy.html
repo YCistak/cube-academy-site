@@ -13,46 +13,56 @@
 </header>
 <main>
 <h1>Gizlilik Politikası</h1>
-<p class="muted">Yürürlük tarihi: 6 Aralık 2026</p>
+<p class="muted">Yürürlük tarihi: 19 Aralık 2026</p>
 
 <h2>1. Veri sorumlusu</h2>
 <p>Cube Academy uygulamasının geliştiricisi Fluxify Interactive'dir. İletişim: <a href="mailto:fluxifyinteractive@gmail.com">fluxifyinteractive@gmail.com</a></p>
 
 <h2>2. Hesapsız kullanım</h2>
-<p>Uygulamayı hesap açmadan kullandığında kişisel verin toplanmaz ve sunucularımıza gönderilmez. Çözüm kayıtların ve ayarların yalnızca cihazında saklanır.</p>
+<p>Uygulamayı hesap açmadan kullandığında hesap kimliği, e-posta veya profil verisi oluşmaz; çözüm kayıtların ve ayarların yalnızca cihazında saklanır, eşitleme için sunucularımıza gönderilmez. Hesapsız kullanımda da çökme raporları (5. bölüm), toplu kullanım istatistikleri (6), reklamlar (7) ve satın alma (8) aşağıda anlatıldığı gibi işler. Çökme raporlarını ve kullanım istatistiklerini Ayarlar'dan kapatabilirsin.</p>
 
 <h2>3. İsteğe bağlı hesap</h2>
 <p>Hesap açmak zorunlu değildir; hesap yalnızca çözüm geçmişini ve ayarlarını cihazların arasında eşitlemek ve yedeklemek içindir. Hesap açmayı seçersen Google veya Apple ile giriş yaparsın. Bu durumda şu veriler işlenir:</p>
 <ul>
 <li>Hesap kimliği (uid);</li>
 <li>Giriş sağlayıcısının ilettiği e-posta adresi;</li>
-<li>Sağlayıcının ilettiği görünen ad (varsa, isteğe bağlı);</li>
-<li>Eşitlenen uygulama verisi: antrenman oturumları (ad, oluşturma ve silme zamanı), çözüm kayıtları (süre, ceza durumu, karıştırma dizisi, çözüm zamanı) ve eşitlenen ayarlar.</li>
+<li>Profil: görünen ad (2-20 karakter; başlangıçta sağlayıcının ilettiği adın ilk kelimesi, yoksa otomatik üretilen bir ad; istediğin zaman değiştirebilirsin), uygulamadaki hazır avatarlar arasından seçtiğin avatarın numarası ve istersen seçtiğin ülke;</li>
+<li>Eşitlenen uygulama verisi: antrenman oturumları (ad, oluşturma ve silme zamanı), çözüm kayıtları (süre, ceza durumu, karıştırma dizisi, çözüm zamanı) ve eşitlenen ayarlar;</li>
+<li>Onay kaydı: giriş ekranı, devam etmenin bu Gizlilik Politikası'nı kabul etmek anlamına geldiğini bildirir; bu bildirimin sürümü ve zamanı kullanıcı belgene kaydedilir.</li>
 </ul>
-<p>Profil fotoğrafın saklanmaz. Hesap açarken sorduğumuz doğum yılın kaydedilmez; yalnızca yaş şartını denetlemek için kullanılır. Hesap açmadan önce bu verilerin işlenmesi için ayrı bir açık rıza onayı alınır.</p>
+<p>Profil fotoğrafın saklanmaz (sağlayıcının ilettiği fotoğraf adresi hesaptan kaldırılır). Uygulama senin yaşını veya doğum yılını sormaz ve kaydetmez. Profilin yalnızca sana görünür; herkese açık profil veya sıralama listesi yoktur.</p>
 
 <h2>4. Bulut eşitleme ve yurt dışına aktarım</h2>
-<p>Kimlik doğrulama ve eşitleme için Google'ın Firebase Authentication ve Cloud Firestore hizmetleri kullanılır. Bu hizmetlerin sunucuları Türkiye dışında olabilir; dolayısıyla hesap açtığında verilerin yurt dışına aktarılabilir. Bu aktarım, hesap açarken verdiğin açık rızana dayanır. Hesabını ve bulut verilerini istediğin an silebilirsin (bkz. <a href="delete-account.html">Hesap silme</a>).</p>
+<p>Kimlik doğrulama ve eşitleme için Google'ın Firebase Authentication ve Cloud Firestore hizmetleri kullanılır. Cloud Firestore veritabanımız Frankfurt'ta (Almanya, europe-west3) bulunur. Firebase Authentication ile aşağıda anlatılan diğer Google hizmetleri (Crashlytics, Analytics, AdMob) ve RevenueCat verileri Türkiye ve Avrupa Ekonomik Alanı dışındaki ülkelerde de işleyebilir; dolayısıyla hesap açtığında verilerin yurt dışına aktarılabilir. Giriş ekranında devam ederek bu politikayı, bu aktarım dahil, kabul etmiş olursun. Çözüm kayıtların sıkıştırılmış parçalar hâlinde saklanır; bir kaydı sildiğinde diğer cihazlarının da silebilmesi için bulutta silinmiş işareti olarak kalır. Eski günlük parçalar ayda bir birleştirilir. Hesabını ve bulut verilerini istediğin an silebilirsin (bkz. <a href="delete-account.html">Hesap silme</a>).</p>
 
 <h2>5. Çökme raporları (Crashlytics)</h2>
 <p>Uygulama, Firebase Crashlytics ile yalnızca çökme ve temel tanılama bilgilerini gönderir. Bu raporlara hesap kimliğin veya başka bir kullanıcı kimliği iliştirilmez. Bu özelliği uygulamadaki Ayarlar bölümünden "Çökme raporları" anahtarıyla istediğin zaman kapatabilirsin; kapattığında gönderilmemiş raporlar silinir.</p>
 
-<h2>6. Yerel veri ve yedekleme</h2>
+<h2>6. Kullanım istatistikleri (Analytics)</h2>
+<p>Uygulama, Firebase (Google) Analytics'i yalnızca toplu ölçüm için kullanır: hangi ekranların açıldığı (ana sayfa, öğren, pratik, sayfam), ders açma ve tamamlama, algoritma vakası açma, trainer oturumları (set, soru sayısı ve doğruluk aralığı), çözücü kullanımı (mod), kronometrede çözüm yapıldığı bilgisi (süre gönderilmez), günlük karıştırma ve serbest küp açılışları. Hesap kimliği, e-posta, görünen ad veya çözüm süresi gönderilmez, kullanıcı kimliği atanmaz, reklam kimliği toplama kapalıdır. Google Analytics ayrıca ülke, cihaz modeli, işletim sistemi ve uygulama sürümü gibi standart cihaz bilgilerini işleyebilir. Bunu Ayarlar > Veri bölümündeki "Kullanım istatistikleri" anahtarıyla kapatabilirsin. Onay gereken yerlerde toplama, uygulamanın gösterdiği onay formuna (UMP) verdiğin yanıta da bağlıdır; yanıt verene kadar kapalı kalır.</p>
+
+<h2>7. Reklamlar</h2>
+<p>Uygulama, Google AdMob banner reklamlarını yalnızca ana sayfada ve algoritma kütüphanesi listesinde gösterir. Kronometre, ders oynatıcı, çözücü ve trainer ekranlarında reklam yoktur; tam ekran reklam da yoktur. Onay gereken yerlerde, reklam istenmeden önce Google'ın onay formuyla (UMP) tercihin sorulur; onay olmadan reklam isteği yapılmaz. Reklam istekleri kişiselleştirilmemiş olarak işaretlenir. Reklam göstermek için Google, kendi politikaları uyarınca IP adresini ve cihaz tanımlayıcılarını işleyebilir. Gereken bölgelerde onay tercihlerini Ayarlar > Reklamlar bölümündeki "Reklam gizlilik seçenekleri"nden yeniden açabilirsin. Reklamsız Pro satın alırsan (8. bölüm) reklamlar kapanır ve reklam SDK'sı başlatılmaz (yalnızca onay denetimi çalışabilir).</p>
+
+<h2>8. Satın alma (RevenueCat)</h2>
+<p>Pro, Google Play veya App Store üzerinden yapılan tek seferlik, reklamsız bir satın almadır; ödeme bilgilerini biz görmeyiz. Satın almayı doğrulamak ve reklamsız hakkı yönetmek için RevenueCat kullanılır. RevenueCat, mağazadan gelen satın alma bilgisini ve bir tanımlayıcıyı alır: hesapla giriş yaptıysan hesap kimliğini, yapmadıysan kendi ürettiği anonim bir kimliği. Hak, hesaba değil mağaza satın alımına bağlıdır. RevenueCat bu veriyi kendi gizlilik politikasına göre işler.</p>
+
+<h2>9. Yerel veri ve yedekleme</h2>
 <p>Çözüm kayıtların ve ayarların cihazındaki yerel veritabanında ve tercih dosyasında tutulur. Android'de işletim sisteminin Otomatik Yedekleme özelliği (Google hesabına), iOS'ta iCloud yedeği açıksa bu yerel veriler cihaz yedeğine dahil olabilir; bu yedekler Google veya Apple'ın koşullarına tabidir. Uygulama ayrıca verini dosyaya aktarma ve içe aktarma imkânı sunar; oluşturduğun dosya senin kontrolündedir.</p>
 
-<h2>7. Reklam ve üçüncü taraflar</h2>
-<p>Uygulamada şu an reklam yoktur ve reklam amaçlı veri işlenmez. Yukarıda belirtilen Firebase hizmetleri (Authentication, Cloud Firestore, Crashlytics) ve giriş sağlayıcıların (Google, Apple) dışında verini paylaştığımız bir üçüncü taraf yoktur.</p>
+<h2>10. Üçüncü taraflar</h2>
+<p>Verini yalnızca yukarıdaki özellikleri çalıştırmak için gereken hizmet sağlayıcılarla paylaşırız: Google (Firebase Authentication, Cloud Firestore, Crashlytics, Analytics, AdMob, onay formu ve Google ile giriş), Apple (Apple ile giriş) ve RevenueCat (satın alma). Her biri veriyi kendi şartları ve gizlilik politikası uyarınca işler. Bunların dışında kimseyle paylaşmayız.</p>
 
-<h2>8. Çocuklar</h2>
-<p>13 yaşın altındaki kişiler hesap açamaz. Hesapsız kullanım herkese açıktır ve bu modda kişisel veri toplanmaz.</p>
+<h2>11. Çocuklar ve yaş</h2>
+<p>13 yaşın altındaki kişiler hesap açamaz. Uygulama yaş sormaz. Hesapsız kullanım herkese açıktır; bu modda hesap verisi toplanmaz (5-8. bölümler yine geçerlidir).</p>
 
-<h2>9. Saklama süresi ve silme</h2>
-<p>Hesap verilerin, hesabını silene kadar saklanır. Hesabını sildiğinde bulut verilerin ve hesabın silinir. Cihazdaki yerel veriler hesap silinirken tercihine göre cihazda kalır veya silinir; uygulamayı kaldırdığında da cihazdan silinir. Cihaz yedeklerindeki kopyalar Google veya Apple tarafında kendi saklama kurallarına göre kalabilir. Çökme raporları Firebase tarafında kendi saklama süresine göre tutulur.</p>
+<h2>12. Saklama süresi ve silme</h2>
+<p>Hesap verilerin, hesabını silene kadar saklanır. Uygulamada silme (Sayfam → Hesap → Hesabı sil) Google veya Apple ile yeniden giriş ister; Apple ile girişte uygulama Apple'ın yetkilendirme belirtecini de iptal eder. Ardından bulut verilerin (profil, eşitlenen kayıtlar ve silinmiş işaretleri) ve hesabın silinir. Cihazdaki yerel veriler tercihine göre cihazda kalır veya silinir; uygulamayı kaldırdığında da cihazdan silinir. Cihaz yedeklerindeki kopyalar Google veya Apple tarafında kendi saklama kurallarına göre kalabilir. Çökme raporları ve kullanım istatistikleri hesabına bağlanmaz; bunlar ile reklam ve satın alma kayıtları Google, RevenueCat ve mağazalarda kendi saklama kurallarına göre tutulur.</p>
 
-<h2>10. Haklarınız (KVKK m.11)</h2>
+<h2>13. Haklarınız (KVKK m.11)</h2>
 <p>6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 11. maddesi uyarınca; kişisel verinin işlenip işlenmediğini öğrenme, işlenmişse bilgi talep etme, işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme, yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini isteme, silinmesini veya yok edilmesini isteme, bu işlemlerin aktarıldığı üçüncü kişilere bildirilmesini isteme, otomatik sistemlerle analiz sonucu aleyhine bir sonuç çıkmasına itiraz etme ve kanuna aykırı işlenmesi nedeniyle zarara uğraman halinde zararın giderilmesini talep etme haklarına sahipsin. Başvuru için <a href="mailto:fluxifyinteractive@gmail.com">fluxifyinteractive@gmail.com</a> adresine yazabilirsin.</p>
 
-<h2>11. Değişiklikler</h2>
+<h2>14. Değişiklikler</h2>
 <p>Bu politikayı güncelleyebiliriz. Güncel metin bu sayfada yayımlanır ve yürürlük tarihi değiştirilir.</p>
 </main>
 <footer>&copy; 2026 Fluxify Interactive</footer>

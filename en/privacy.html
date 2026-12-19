@@ -13,46 +13,56 @@
 </header>
 <main>
 <h1>Privacy Policy</h1>
-<p class="muted">Effective date: 6 December 2026</p>
+<p class="muted">Effective date: 19 December 2026</p>
 
 <h2>1. Controller</h2>
 <p>The developer of the Cube Academy app is Fluxify Interactive. Contact: <a href="mailto:fluxifyinteractive@gmail.com">fluxifyinteractive@gmail.com</a></p>
 
 <h2>2. Use without an account</h2>
-<p>If you use the app without an account, no personal data is collected or sent to our servers. Your solve records and settings stay on your device only.</p>
+<p>If you use the app without an account, no account ID, email address or profile data is created; your solve records and settings stay on your device and are not sent to our servers for syncing. Even without an account, crash reports (section 5), aggregate usage statistics (section 6), ads (section 7) and purchases (section 8) work as described below. You can turn off crash reports and usage statistics in Settings.</p>
 
 <h2>3. Optional account</h2>
 <p>Creating an account is not required; it only exists to sync and back up your solve history and settings across devices. If you choose to create one, you sign in with Google or Apple. The following data is then processed:</p>
 <ul>
 <li>Account ID (uid);</li>
 <li>The email address provided by the sign-in provider;</li>
-<li>The display name provided by the provider (if any, optional);</li>
-<li>Synced app data: practice sessions (name, creation and deletion time), solve records (time, penalty status, scramble, solve time) and synced settings.</li>
+<li>Profile: display name (2-20 characters; at first the first word of the name your provider sends, or a generated name if there is none; you can change it at any time), the number of the built-in avatar you pick, and a country if you choose one;</li>
+<li>Synced app data: practice sessions (name, creation and deletion time), solve records (time, penalty status, scramble, solve time) and synced settings;</li>
+<li>Acceptance record: the sign-in screen tells you that continuing means accepting this Privacy Policy; the version and time of that notice are saved in your user document.</li>
 </ul>
-<p>Your profile photo is not stored. The birth year we ask for when you create an account is not saved; it is only used to check the age requirement. A separate explicit consent is requested before the account is created.</p>
+<p>Your profile photo is not stored (any photo address sent by the provider is removed from the account). The app does not ask for or store your age or birth year. Your profile is visible only to you; there are no public profiles or leaderboards.</p>
 
 <h2>4. Cloud sync and international transfer</h2>
-<p>Google's Firebase Authentication and Cloud Firestore services are used for sign-in and sync. The servers of these services may be located outside Türkiye, so when you create an account your data may be transferred abroad. This transfer is based on the explicit consent you give when creating the account. You can delete your account and cloud data at any time (see <a href="delete-account.html">Delete account</a>).</p>
+<p>Google's Firebase Authentication and Cloud Firestore services are used for sign-in and sync. Our Cloud Firestore database is located in Frankfurt, Germany (europe-west3). Firebase Authentication, the other Google services described below (Crashlytics, Analytics, AdMob) and RevenueCat may process data in other countries, including outside Türkiye and the European Economic Area, so if you create an account your data may be transferred abroad. By continuing on the sign-in screen you accept this policy, including this transfer. Your solve records are stored as compressed batches; when you delete a record, it stays in the cloud as a deletion marker so your other devices can remove it too. Older daily batches are merged into monthly ones. You can delete your account and cloud data at any time (see <a href="delete-account.html">Delete account</a>).</p>
 
 <h2>5. Crash reports (Crashlytics)</h2>
 <p>The app uses Firebase Crashlytics to send only crash and basic diagnostic information. No account ID or other user identifier is attached to these reports. You can turn this off at any time with the "Crash reports" switch in the app's Settings; turning it off deletes unsent reports.</p>
 
-<h2>6. Local data and backups</h2>
+<h2>6. Usage statistics (Analytics)</h2>
+<p>The app uses Firebase (Google) Analytics only for aggregate measurement: which screens are opened (home, learn, practice, my page), lessons opened and completed, algorithm cases opened, trainer sessions (set, number of questions and an accuracy range), solver use (mode), the fact that a solve was made on the timer (the time is not sent), and opening the daily scramble or the free cube. No account ID, email, display name or solve time is sent, no user ID is assigned, and advertising ID collection is turned off. Google Analytics may additionally process standard device information such as country, device model, operating system and app version. You can turn this off with the "Usage statistics" switch in Settings > Data. Where consent is required, collection also depends on your answer in the consent form (UMP) the app shows; until you answer, it stays off.</p>
+
+<h2>7. Ads</h2>
+<p>The app shows Google AdMob banner ads only on the home screen and the algorithm library list. There are no ads in the timer, lesson player, solver or trainers, and no full-screen ads. Where consent is required, your choice is asked in Google's consent form (UMP) before any ad is requested; no ad request is made without it. Ad requests are marked as non-personalized. To serve ads, Google may process your IP address and device identifiers under its own policies. Where available, you can reopen your consent choices under Settings > Ads > "Ad privacy options". If you buy the ad-free Pro (section 8), ads are turned off and the ad SDK is not started (only the consent check may run).</p>
+
+<h2>8. Purchases (RevenueCat)</h2>
+<p>Pro is a one-time, ad-free purchase made through Google Play or the App Store; we never see your payment details. We use RevenueCat to verify the purchase and manage the ad-free entitlement. RevenueCat receives the purchase information from the store and an identifier: your account ID if you are signed in, otherwise an anonymous ID it generates. The entitlement is tied to your store purchase, not to an account. RevenueCat processes this data under its own privacy policy.</p>
+
+<h2>9. Local data and backups</h2>
 <p>Your solve records and settings are kept in the local database and preferences file on your device. If the operating system's Auto Backup (to your Google account) on Android or iCloud backup on iOS is on, this local data may be included in your device backup, which is subject to Google's or Apple's terms. The app also lets you export and import your data as a file; the file you create is under your control.</p>
 
-<h2>7. Ads and third parties</h2>
-<p>There are currently no ads in the app and no data is processed for advertising. Other than the Firebase services mentioned above (Authentication, Cloud Firestore, Crashlytics) and the sign-in providers (Google, Apple), we do not share your data with any third party.</p>
+<h2>10. Third parties</h2>
+<p>We share data only with the service providers needed to run the features above: Google (Firebase Authentication, Cloud Firestore, Crashlytics, Analytics, AdMob, the consent form and Google sign-in), Apple (Apple sign-in) and RevenueCat (purchases). Each processes data under its own terms and privacy policy. We do not share your data with anyone else.</p>
 
-<h2>8. Children</h2>
-<p>People under 13 cannot create an account. Use without an account is open to everyone, and no personal data is collected in that mode.</p>
+<h2>11. Children and age</h2>
+<p>People under 13 cannot create an account. The app does not ask for your age. Use without an account is open to everyone; no account data is collected in that mode (sections 5-8 still apply).</p>
 
-<h2>9. Retention and deletion</h2>
-<p>Your account data is kept until you delete your account. When you delete your account, your cloud data and the account are deleted. Data on your device either stays or is deleted when you delete the account, depending on your choice; uninstalling the app also removes it. Copies in device backups may remain with Google or Apple under their own retention rules. Crash reports are kept by Firebase for its own retention period.</p>
+<h2>12. Retention and deletion</h2>
+<p>Your account data is kept until you delete your account. Deleting it in the app (My page → Account → Delete account) asks you to sign in again with Google or Apple; with Apple sign-in the app also revokes Apple's authorization token. Then your cloud data (profile, synced records and deletion markers) and the account are deleted. Data on your device either stays or is deleted according to your choice; uninstalling the app also removes it. Copies in device backups may remain with Google or Apple under their own retention rules. Crash reports and usage statistics are not linked to your account; they, together with ad and purchase records, are kept by Google, RevenueCat and the stores under their own retention rules.</p>
 
-<h2>10. Your rights (Turkish KVKK Art. 11)</h2>
+<h2>13. Your rights (Turkish KVKK Art. 11)</h2>
 <p>Under Article 11 of the Turkish Personal Data Protection Law No. 6698, you have the right to learn whether your personal data is processed, request information about it, learn its purpose and whether it is used accordingly, know the third parties it is transferred to in Türkiye or abroad, request correction of incomplete or inaccurate data, request deletion or destruction, request that these actions be notified to third parties the data was transferred to, object to an adverse result arising from automated analysis, and claim compensation for damage caused by unlawful processing. To apply, write to <a href="mailto:fluxifyinteractive@gmail.com">fluxifyinteractive@gmail.com</a>.</p>
 
-<h2>11. Changes</h2>
+<h2>14. Changes</h2>
 <p>We may update this policy. The current text is published on this page and the effective date is changed.</p>
 </main>
 <footer>&copy; 2026 Fluxify Interactive</footer>
