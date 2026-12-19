@@ -13,46 +13,56 @@
 </header>
 <main>
 <h1>Datenschutzerklärung</h1>
-<p class="muted">Gültig ab: 6. Dezember 2026</p>
+<p class="muted">Gültig ab: 19. Dezember 2026</p>
 
 <h2>1. Verantwortlicher</h2>
 <p>Entwickler der App Cube Academy ist Fluxify Interactive. Kontakt: <a href="mailto:fluxifyinteractive@gmail.com">fluxifyinteractive@gmail.com</a></p>
 
 <h2>2. Nutzung ohne Konto</h2>
-<p>Wenn du die App ohne Konto nutzt, werden keine personenbezogenen Daten erhoben oder an unsere Server gesendet. Deine Lösungsaufzeichnungen und Einstellungen bleiben ausschließlich auf deinem Gerät.</p>
+<p>Wenn du die App ohne Konto nutzt, werden keine Konto-ID, keine E-Mail-Adresse und keine Profildaten erzeugt; deine Lösungsaufzeichnungen und Einstellungen bleiben nur auf deinem Gerät und werden nicht zur Synchronisierung an unsere Server gesendet. Auch ohne Konto funktionieren Absturzberichte (Abschnitt 5), aggregierte Nutzungsstatistik (Abschnitt 6), Werbung (Abschnitt 7) und Käufe (Abschnitt 8) wie unten beschrieben. Absturzberichte und Nutzungsstatistik kannst du in den Einstellungen ausschalten.</p>
 
 <h2>3. Optionales Konto</h2>
-<p>Ein Konto ist nicht erforderlich; es dient nur dazu, deinen Lösungsverlauf und deine Einstellungen zwischen Geräten zu synchronisieren und zu sichern. Wenn du dich für ein Konto entscheidest, meldest du dich mit Google oder Apple an. Dann werden folgende Daten verarbeitet:</p>
+<p>Ein Konto ist nicht erforderlich; es dient nur dazu, deinen Lösungsverlauf und deine Einstellungen geräteübergreifend zu synchronisieren und zu sichern. Wenn du dich dafür entscheidest, meldest du dich mit Google oder Apple an. Dann werden folgende Daten verarbeitet:</p>
 <ul>
 <li>Konto-ID (uid);</li>
 <li>Die vom Anmeldeanbieter übermittelte E-Mail-Adresse;</li>
-<li>Der vom Anbieter übermittelte Anzeigename (falls vorhanden, optional);</li>
-<li>Synchronisierte App-Daten: Trainingssitzungen (Name, Erstellungs- und Löschzeitpunkt), Lösungsaufzeichnungen (Zeit, Strafstatus, Scramble, Lösungszeitpunkt) und synchronisierte Einstellungen.</li>
+<li>Profil: Anzeigename (2-20 Zeichen; zunächst das erste Wort des von deinem Anbieter übermittelten Namens oder, falls keiner vorhanden ist, ein erzeugter Name; du kannst ihn jederzeit ändern), die Nummer des integrierten Avatars, den du auswählst, und, wenn du möchtest, ein Land;</li>
+<li>Synchronisierte App-Daten: Trainingssitzungen (Name, Erstellungs- und Löschzeitpunkt), Lösungsaufzeichnungen (Zeit, Strafstatus, Scramble, Lösungszeitpunkt) und synchronisierte Einstellungen;</li>
+<li>Zustimmungsnachweis: Der Anmeldebildschirm weist darauf hin, dass das Fortfahren die Annahme dieser Datenschutzerklärung bedeutet; Version und Zeitpunkt dieses Hinweises werden in deinem Nutzerdokument gespeichert.</li>
 </ul>
-<p>Dein Profilfoto wird nicht gespeichert. Das Geburtsjahr, nach dem wir bei der Kontoerstellung fragen, wird nicht gespeichert; es dient nur zur Prüfung der Altersanforderung. Vor der Kontoerstellung wird eine gesonderte ausdrückliche Einwilligung eingeholt.</p>
+<p>Dein Profilfoto wird nicht gespeichert (eine vom Anbieter übermittelte Foto-Adresse wird aus dem Konto entfernt). Die App fragt weder dein Alter noch dein Geburtsjahr ab und speichert beides nicht. Dein Profil ist nur für dich sichtbar; es gibt keine öffentlichen Profile und keine Bestenlisten.</p>
 
 <h2>4. Cloud-Synchronisierung und internationale Übermittlung</h2>
-<p>Für Anmeldung und Synchronisierung werden die Dienste Firebase Authentication und Cloud Firestore von Google verwendet. Die Server dieser Dienste können sich außerhalb der Türkei befinden, sodass deine Daten bei der Kontoerstellung ins Ausland übermittelt werden können. Diese Übermittlung beruht auf der ausdrücklichen Einwilligung, die du bei der Kontoerstellung erteilst. Du kannst dein Konto und deine Cloud-Daten jederzeit löschen (siehe <a href="delete-account.html">Konto löschen</a>).</p>
+<p>Für Anmeldung und Synchronisierung werden die Dienste Firebase Authentication und Cloud Firestore von Google genutzt. Unsere Cloud-Firestore-Datenbank befindet sich in Frankfurt (Deutschland, europe-west3). Firebase Authentication, die weiteren unten beschriebenen Google-Dienste (Crashlytics, Analytics, AdMob) und RevenueCat können Daten auch in anderen Ländern verarbeiten, auch außerhalb der Türkei und des Europäischen Wirtschaftsraums; wenn du ein Konto anlegst, können deine Daten daher ins Ausland übermittelt werden. Indem du auf dem Anmeldebildschirm fortfährst, akzeptierst du diese Erklärung einschließlich dieser Übermittlung. Deine Lösungsaufzeichnungen werden als komprimierte Pakete gespeichert; wenn du einen Eintrag löschst, bleibt er in der Cloud als Löschmarkierung bestehen, damit auch deine anderen Geräte ihn entfernen können. Ältere Tagespakete werden monatlich zusammengeführt. Du kannst dein Konto und deine Cloud-Daten jederzeit löschen (siehe <a href="delete-account.html">Konto löschen</a>).</p>
 
 <h2>5. Absturzberichte (Crashlytics)</h2>
 <p>Die App verwendet Firebase Crashlytics, um ausschließlich Absturz- und grundlegende Diagnoseinformationen zu senden. An diese Berichte werden weder deine Konto-ID noch eine andere Nutzerkennung angehängt. Du kannst dies jederzeit mit dem Schalter „Absturzberichte“ in den Einstellungen der App deaktivieren; beim Deaktivieren werden noch nicht gesendete Berichte gelöscht.</p>
 
-<h2>6. Lokale Daten und Sicherungen</h2>
+<h2>6. Nutzungsstatistik (Analytics)</h2>
+<p>Die App nutzt Firebase (Google) Analytics nur für aggregierte Messungen: welche Bildschirme geöffnet werden (Start, Lernen, Üben, Meine Seite), geöffnete und abgeschlossene Lektionen, geöffnete Algorithmus-Fälle, Trainer-Sitzungen (Set, Fragenzahl und ein Trefferbereich), Nutzung des Lösers (Modus), die Tatsache, dass auf dem Timer eine Lösung erfolgte (die Zeit wird nicht gesendet), sowie das Öffnen des täglichen Scrambles oder des freien Würfels. Es werden keine Konto-ID, E-Mail, kein Anzeigename und keine Lösungszeit gesendet, es wird keine Nutzer-ID vergeben und die Erfassung der Werbe-ID ist deaktiviert. Google Analytics kann zusätzlich übliche Geräteinformationen wie Land, Gerätemodell, Betriebssystem und App-Version verarbeiten. Du kannst dies mit dem Schalter „Nutzungsstatistik“ unter Einstellungen > Daten ausschalten. Wo eine Einwilligung erforderlich ist, hängt die Erfassung außerdem von deiner Antwort im Einwilligungsformular (UMP) ab, das die App anzeigt; bis du antwortest, bleibt sie aus.</p>
+
+<h2>7. Werbung</h2>
+<p>Die App zeigt Banner-Werbung von Google AdMob nur auf dem Startbildschirm und in der Liste der Algorithmen-Bibliothek. Im Timer, im Lektionsplayer, im Löser und in den Trainern gibt es keine Werbung und auch keine Vollbildwerbung. Wo eine Einwilligung erforderlich ist, wird deine Entscheidung im Einwilligungsformular von Google (UMP) abgefragt, bevor Werbung angefordert wird; ohne sie wird keine Werbung angefordert. Werbeanfragen werden als nicht personalisiert gekennzeichnet. Zur Auslieferung von Werbung kann Google deine IP-Adresse und Gerätekennungen gemäß den eigenen Richtlinien verarbeiten. Wo verfügbar, kannst du deine Einwilligungsoptionen unter Einstellungen > Werbung > „Datenschutzoptionen für Werbung“ erneut öffnen. Wenn du das werbefreie Pro kaufst (Abschnitt 8), wird die Werbung abgeschaltet und das Werbe-SDK nicht gestartet (nur die Einwilligungsprüfung kann laufen).</p>
+
+<h2>8. Käufe (RevenueCat)</h2>
+<p>Pro ist ein einmaliger, werbefreier Kauf über Google Play oder den App Store; deine Zahlungsdaten sehen wir nie. Wir nutzen RevenueCat, um den Kauf zu überprüfen und den Anspruch auf Werbefreiheit zu verwalten. RevenueCat erhält die Kaufinformationen vom Store und eine Kennung: deine Konto-ID, wenn du angemeldet bist, andernfalls eine anonyme ID, die es selbst erzeugt. Der Anspruch ist an deinen Kauf im Store gebunden, nicht an ein Konto. RevenueCat verarbeitet diese Daten gemäß der eigenen Datenschutzerklärung.</p>
+
+<h2>9. Lokale Daten und Sicherungen</h2>
 <p>Deine Lösungsaufzeichnungen und Einstellungen werden in der lokalen Datenbank und der Einstellungsdatei auf deinem Gerät gespeichert. Ist die automatische Sicherung des Betriebssystems (in dein Google-Konto) unter Android oder die iCloud-Sicherung unter iOS aktiviert, können diese lokalen Daten in die Gerätesicherung einbezogen werden; diese unterliegt den Bedingungen von Google bzw. Apple. Die App ermöglicht außerdem, deine Daten als Datei zu exportieren und zu importieren; die von dir erstellte Datei liegt in deiner Hand.</p>
 
-<h2>7. Werbung und Dritte</h2>
-<p>In der App gibt es derzeit keine Werbung, und es werden keine Daten zu Werbezwecken verarbeitet. Außer den oben genannten Firebase-Diensten (Authentication, Cloud Firestore, Crashlytics) und den Anmeldeanbietern (Google, Apple) geben wir deine Daten an keine Dritten weiter.</p>
+<h2>10. Dritte</h2>
+<p>Wir geben Daten nur an die Dienstleister weiter, die für die oben genannten Funktionen nötig sind: Google (Firebase Authentication, Cloud Firestore, Crashlytics, Analytics, AdMob, das Einwilligungsformular und die Anmeldung mit Google), Apple (Anmeldung mit Apple) und RevenueCat (Käufe). Jeder verarbeitet Daten nach eigenen Bedingungen und Datenschutzerklärungen. An niemanden sonst geben wir deine Daten weiter.</p>
 
-<h2>8. Kinder</h2>
-<p>Personen unter 13 Jahren können kein Konto erstellen. Die Nutzung ohne Konto steht allen offen, und in diesem Modus werden keine personenbezogenen Daten erhoben.</p>
+<h2>11. Kinder und Alter</h2>
+<p>Personen unter 13 Jahren können kein Konto anlegen. Die App fragt dein Alter nicht ab. Die Nutzung ohne Konto steht allen offen; in diesem Modus werden keine Kontodaten erhoben (die Abschnitte 5-8 gelten weiterhin).</p>
 
-<h2>9. Speicherdauer und Löschung</h2>
-<p>Deine Kontodaten werden bis zur Löschung deines Kontos gespeichert. Wenn du dein Konto löschst, werden deine Cloud-Daten und das Konto gelöscht. Lokale Daten auf deinem Gerät bleiben bei der Kontolöschung je nach deiner Wahl erhalten oder werden gelöscht; auch durch Deinstallation der App werden sie vom Gerät entfernt. Kopien in Gerätesicherungen können bei Google oder Apple nach deren eigenen Aufbewahrungsregeln bestehen bleiben. Absturzberichte werden von Firebase für dessen eigene Aufbewahrungsdauer gespeichert.</p>
+<h2>12. Speicherdauer und Löschung</h2>
+<p>Deine Kontodaten werden gespeichert, bis du dein Konto löschst. Beim Löschen in der App (Meine Seite → Konto → Konto löschen) musst du dich erneut mit Google oder Apple anmelden; bei Apple-Anmeldung widerruft die App außerdem das Autorisierungstoken von Apple. Anschließend werden deine Cloud-Daten (Profil, synchronisierte Einträge und Löschmarkierungen) und das Konto gelöscht. Daten auf deinem Gerät bleiben je nach deiner Wahl erhalten oder werden gelöscht; auch das Deinstallieren der App entfernt sie. Kopien in Geräte-Sicherungen können bei Google oder Apple nach deren eigenen Regeln bestehen bleiben. Absturzberichte und Nutzungsstatistik werden nicht mit deinem Konto verknüpft; sie werden zusammen mit Werbe- und Kaufdaten von Google, RevenueCat und den Stores nach deren eigenen Aufbewahrungsregeln gespeichert.</p>
 
-<h2>10. Deine Rechte (türkisches KVKK, Art. 11)</h2>
+<h2>13. Deine Rechte (türkisches KVKK, Art. 11)</h2>
 <p>Nach Artikel 11 des türkischen Gesetzes Nr. 6698 zum Schutz personenbezogener Daten hast du das Recht, zu erfahren, ob deine personenbezogenen Daten verarbeitet werden; hierzu Auskunft zu verlangen; den Zweck der Verarbeitung und ob sie zweckgemäß verwendet werden zu erfahren; die Dritten zu erfahren, an die sie im In- oder Ausland übermittelt werden; die Berichtigung unvollständiger oder unrichtiger Daten zu verlangen; die Löschung oder Vernichtung zu verlangen; zu verlangen, dass diese Vorgänge den Dritten mitgeteilt werden, an die die Daten übermittelt wurden; einem nachteiligen Ergebnis einer ausschließlich automatisierten Analyse zu widersprechen; und Ersatz des Schadens zu verlangen, der durch eine rechtswidrige Verarbeitung entstanden ist. Für einen Antrag schreibe an <a href="mailto:fluxifyinteractive@gmail.com">fluxifyinteractive@gmail.com</a>.</p>
 
-<h2>11. Änderungen</h2>
+<h2>14. Änderungen</h2>
 <p>Wir können diese Erklärung aktualisieren. Der aktuelle Text wird auf dieser Seite veröffentlicht, und das Datum des Inkrafttretens wird geändert.</p>
 </main>
 <footer>&copy; 2026 Fluxify Interactive</footer>

@@ -13,46 +13,56 @@
 </header>
 <main>
 <h1>Politique de confidentialité</h1>
-<p class="muted">Date d’entrée en vigueur : 6 décembre 2026</p>
+<p class="muted">Date d’entrée en vigueur : 19 décembre 2026</p>
 
 <h2>1. Responsable du traitement</h2>
 <p>Le développeur de l’application Cube Academy est Fluxify Interactive. Contact : <a href="mailto:fluxifyinteractive@gmail.com">fluxifyinteractive@gmail.com</a></p>
 
 <h2>2. Utilisation sans compte</h2>
-<p>Si tu utilises l’application sans compte, aucune donnée personnelle n’est collectée ni envoyée à nos serveurs. Tes enregistrements de résolutions et tes réglages restent uniquement sur ton appareil.</p>
+<p>Si tu utilises l’application sans compte, aucun identifiant de compte, e-mail ou donnée de profil n’est créé ; tes enregistrements de résolutions et tes réglages restent uniquement sur ton appareil et ne sont pas envoyés à nos serveurs pour la synchronisation. Même sans compte, les rapports de plantage (section 5), les statistiques d’usage agrégées (section 6), les publicités (section 7) et les achats (section 8) fonctionnent comme décrit ci-dessous. Tu peux désactiver les rapports de plantage et les statistiques d’usage dans les Réglages.</p>
 
 <h2>3. Compte facultatif</h2>
-<p>Créer un compte n’est pas obligatoire ; il sert uniquement à synchroniser et à sauvegarder ton historique de résolutions et tes réglages entre tes appareils. Si tu choisis d’en créer un, tu te connectes avec Google ou Apple. Les données suivantes sont alors traitées :</p>
+<p>Créer un compte n’est pas obligatoire ; il sert uniquement à synchroniser et à sauvegarder ton historique de résolutions et tes réglages entre appareils. Si tu choisis d’en créer un, tu te connectes avec Google ou Apple. Les données suivantes sont alors traitées :</p>
 <ul>
 <li>Identifiant du compte (uid) ;</li>
 <li>L’adresse e-mail transmise par le fournisseur de connexion ;</li>
-<li>Le nom d’affichage transmis par le fournisseur (s’il existe, facultatif) ;</li>
-<li>Données d’application synchronisées : séances d’entraînement (nom, date de création et de suppression), enregistrements de résolutions (temps, état de pénalité, mélange, moment de la résolution) et réglages synchronisés.</li>
+<li>Profil : nom d’affichage (2 à 20 caractères ; au départ, le premier mot du nom transmis par ton fournisseur ou, à défaut, un nom généré ; tu peux le modifier à tout moment), le numéro de l’avatar intégré que tu choisis et, si tu le souhaites, un pays ;</li>
+<li>Données de l’application synchronisées : séances d’entraînement (nom, heure de création et de suppression), enregistrements de résolutions (temps, état de pénalité, mélange, heure de la résolution) et réglages synchronisés ;</li>
+<li>Trace d’acceptation : l’écran de connexion indique que continuer vaut acceptation de la présente Politique de confidentialité ; la version et l’heure de cet avis sont enregistrées dans ton document utilisateur.</li>
 </ul>
-<p>Ta photo de profil n’est pas conservée. L’année de naissance demandée lors de la création du compte n’est pas enregistrée ; elle sert uniquement à vérifier la condition d’âge. Un consentement explicite distinct est demandé avant la création du compte.</p>
+<p>Ta photo de profil n’est pas conservée (l’adresse de photo transmise par le fournisseur est retirée du compte). L’application ne demande ni ne conserve ton âge ou ton année de naissance. Ton profil n’est visible que par toi ; il n’y a ni profils publics ni classements.</p>
 
 <h2>4. Synchronisation dans le cloud et transfert international</h2>
-<p>Les services Firebase Authentication et Cloud Firestore de Google sont utilisés pour la connexion et la synchronisation. Les serveurs de ces services peuvent se trouver en dehors de la Türkiye ; ainsi, lorsque tu crées un compte, tes données peuvent être transférées à l’étranger. Ce transfert repose sur le consentement explicite que tu donnes lors de la création du compte. Tu peux supprimer ton compte et tes données dans le cloud à tout moment (voir <a href="delete-account.html">Supprimer le compte</a>).</p>
+<p>Les services Firebase Authentication et Cloud Firestore de Google servent à la connexion et à la synchronisation. Notre base Cloud Firestore se trouve à Francfort (Allemagne, europe-west3). Firebase Authentication, les autres services Google décrits ci-dessous (Crashlytics, Analytics, AdMob) et RevenueCat peuvent traiter des données dans d’autres pays, y compris hors de Turquie et de l’Espace économique européen ; si tu crées un compte, tes données peuvent donc être transférées à l’étranger. En continuant sur l’écran de connexion, tu acceptes cette politique, y compris ce transfert. Tes enregistrements de résolutions sont stockés sous forme de lots compressés ; lorsque tu supprimes un enregistrement, il reste dans le cloud comme marque de suppression afin que tes autres appareils puissent aussi le retirer. Les anciens lots quotidiens sont fusionnés par mois. Tu peux supprimer ton compte et tes données dans le cloud à tout moment (voir <a href="delete-account.html">Suppression du compte</a>).</p>
 
 <h2>5. Rapports de plantage (Crashlytics)</h2>
 <p>L’application utilise Firebase Crashlytics pour envoyer uniquement des informations sur les plantages et des diagnostics de base. Aucun identifiant de compte ni aucun autre identifiant d’utilisateur n’est joint à ces rapports. Tu peux désactiver cette option à tout moment avec l’interrupteur « Rapports de plantage » dans les Réglages de l’application ; la désactivation supprime les rapports non envoyés.</p>
 
-<h2>6. Données locales et sauvegardes</h2>
+<h2>6. Statistiques d’usage (Analytics)</h2>
+<p>L’application utilise Firebase (Google) Analytics uniquement pour des mesures agrégées : quels écrans sont ouverts (accueil, apprendre, s’entraîner, ma page), leçons ouvertes et terminées, cas d’algorithmes ouverts, séances de l’entraîneur (série, nombre de questions et tranche de réussite), usage du solveur (mode), le fait qu’une résolution a été faite au chronomètre (le temps n’est pas envoyé) et l’ouverture du mélange du jour ou du cube libre. Aucun identifiant de compte, e-mail, nom d’affichage ou temps de résolution n’est envoyé, aucun identifiant d’utilisateur n’est attribué et la collecte de l’identifiant publicitaire est désactivée. Google Analytics peut en outre traiter des informations d’appareil standard comme le pays, le modèle, le système d’exploitation et la version de l’application. Tu peux le désactiver avec l’interrupteur « Statistiques d’usage » dans Réglages > Données. Là où le consentement est requis, la collecte dépend aussi de ta réponse dans le formulaire de consentement (UMP) affiché par l’application ; tant que tu n’as pas répondu, elle reste désactivée.</p>
+
+<h2>7. Publicités</h2>
+<p>L’application affiche des bannières publicitaires Google AdMob uniquement sur l’écran d’accueil et dans la liste de la bibliothèque d’algorithmes. Il n’y a pas de publicité dans le chronomètre, le lecteur de leçons, le solveur ni les entraîneurs, ni de publicité plein écran. Là où le consentement est requis, ton choix est demandé dans le formulaire de Google (UMP) avant toute demande de publicité ; sans lui, aucune publicité n’est demandée. Les demandes de publicité sont marquées comme non personnalisées. Pour diffuser des publicités, Google peut traiter ton adresse IP et des identifiants d’appareil selon ses propres politiques. Lorsque c’est disponible, tu peux rouvrir tes choix de consentement dans Réglages > Publicités > « Options de confidentialité des pubs ». Si tu achètes Pro sans publicité (section 8), les publicités sont désactivées et le SDK publicitaire n’est pas démarré (seule la vérification du consentement peut s’exécuter).</p>
+
+<h2>8. Achats (RevenueCat)</h2>
+<p>Pro est un achat unique, sans publicité, effectué via Google Play ou l’App Store ; nous ne voyons jamais tes informations de paiement. Nous utilisons RevenueCat pour vérifier l’achat et gérer le droit à l’absence de publicité. RevenueCat reçoit les informations d’achat du magasin et un identifiant : ton identifiant de compte si tu es connecté, sinon un identifiant anonyme qu’il génère. Le droit est lié à ton achat dans le magasin, pas à un compte. RevenueCat traite ces données selon sa propre politique de confidentialité.</p>
+
+<h2>9. Données locales et sauvegardes</h2>
 <p>Tes enregistrements de résolutions et tes réglages sont conservés dans la base de données locale et le fichier de préférences de ton appareil. Si la sauvegarde automatique du système (vers ton compte Google) sur Android ou la sauvegarde iCloud sur iOS est activée, ces données locales peuvent être incluses dans la sauvegarde de ton appareil, soumise aux conditions de Google ou d’Apple. L’application te permet aussi d’exporter et d’importer tes données sous forme de fichier ; le fichier que tu crées reste sous ton contrôle.</p>
 
-<h2>7. Publicité et tiers</h2>
-<p>Il n’y a actuellement aucune publicité dans l’application et aucune donnée n’est traitée à des fins publicitaires. En dehors des services Firebase mentionnés ci-dessus (Authentication, Cloud Firestore, Crashlytics) et des fournisseurs de connexion (Google, Apple), nous ne partageons tes données avec aucun tiers.</p>
+<h2>10. Tiers</h2>
+<p>Nous ne partageons des données qu’avec les prestataires nécessaires au fonctionnement des fonctions ci-dessus : Google (Firebase Authentication, Cloud Firestore, Crashlytics, Analytics, AdMob, le formulaire de consentement et la connexion avec Google), Apple (connexion avec Apple) et RevenueCat (achats). Chacun traite les données selon ses propres conditions et sa propre politique de confidentialité. Nous ne partageons tes données avec personne d’autre.</p>
 
-<h2>8. Enfants</h2>
-<p>Les personnes de moins de 13 ans ne peuvent pas créer de compte. L’utilisation sans compte est ouverte à tous et aucune donnée personnelle n’est collectée dans ce mode.</p>
+<h2>11. Enfants et âge</h2>
+<p>Les personnes de moins de 13 ans ne peuvent pas créer de compte. L’application ne demande pas ton âge. L’utilisation sans compte est ouverte à tous ; dans ce mode, aucune donnée de compte n’est collectée (les sections 5 à 8 restent applicables).</p>
 
-<h2>9. Durée de conservation et suppression</h2>
-<p>Les données de ton compte sont conservées jusqu’à ce que tu supprimes ton compte. Lorsque tu supprimes ton compte, tes données dans le cloud et le compte sont supprimés. Les données locales de ton appareil sont conservées ou supprimées lors de la suppression du compte selon ton choix ; la désinstallation de l’application les supprime aussi de l’appareil. Les copies présentes dans les sauvegardes de l’appareil peuvent subsister chez Google ou Apple selon leurs propres règles de conservation. Les rapports de plantage sont conservés par Firebase pendant sa propre durée de conservation.</p>
+<h2>12. Durée de conservation et suppression</h2>
+<p>Les données de ton compte sont conservées jusqu’à ce que tu le supprimes. La suppression dans l’application (Ma page → Compte → Supprimer le compte) te demande de te reconnecter avec Google ou Apple ; avec Apple, l’application révoque aussi le jeton d’autorisation d’Apple. Ensuite, tes données dans le cloud (profil, enregistrements synchronisés et marques de suppression) et le compte sont supprimés. Les données locales de ton appareil restent ou sont supprimées selon ton choix ; désinstaller l’application les supprime aussi. Les copies dans les sauvegardes de l’appareil peuvent rester chez Google ou Apple selon leurs propres règles. Les rapports de plantage et les statistiques d’usage ne sont pas liés à ton compte ; avec les données publicitaires et d’achat, ils sont conservés par Google, RevenueCat et les magasins selon leurs propres règles de conservation.</p>
 
-<h2>10. Tes droits (KVKK turque, art. 11)</h2>
+<h2>13. Tes droits (KVKK turque, art. 11)</h2>
 <p>En vertu de l’article 11 de la loi turque n° 6698 relative à la protection des données personnelles, tu as le droit de savoir si tes données personnelles sont traitées ; d’en demander des informations ; de connaître la finalité du traitement et si elles sont utilisées conformément à cette finalité ; de connaître les tiers auxquels elles sont transférées en Türkiye ou à l’étranger ; de demander la rectification des données incomplètes ou inexactes ; d’en demander la suppression ou la destruction ; de demander que ces opérations soient notifiées aux tiers auxquels les données ont été transférées ; de t’opposer à un résultat défavorable résultant d’une analyse par des systèmes automatisés ; et de demander réparation du préjudice causé par un traitement illicite. Pour exercer ces droits, écris à <a href="mailto:fluxifyinteractive@gmail.com">fluxifyinteractive@gmail.com</a>.</p>
 
-<h2>11. Modifications</h2>
+<h2>14. Modifications</h2>
 <p>Nous pouvons mettre à jour cette politique. Le texte en vigueur est publié sur cette page et la date d’entrée en vigueur est modifiée.</p>
 </main>
 <footer>&copy; 2026 Fluxify Interactive</footer>

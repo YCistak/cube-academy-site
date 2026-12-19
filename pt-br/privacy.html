@@ -13,46 +13,56 @@
 </header>
 <main>
 <h1>Política de Privacidade</h1>
-<p class="muted">Data de vigência: 6 de dezembro de 2026</p>
+<p class="muted">Data de vigência: 19 de dezembro de 2026</p>
 
 <h2>1. Controlador</h2>
 <p>O desenvolvedor do aplicativo Cube Academy é a Fluxify Interactive. Contato: <a href="mailto:fluxifyinteractive@gmail.com">fluxifyinteractive@gmail.com</a></p>
 
 <h2>2. Uso sem conta</h2>
-<p>Se você usa o aplicativo sem criar uma conta, nenhum dado pessoal é coletado nem enviado aos nossos servidores. Seus registros de resoluções e suas configurações ficam apenas no seu dispositivo.</p>
+<p>Se você usa o aplicativo sem conta, nenhum identificador de conta, e-mail ou dado de perfil é criado; seus registros de resoluções e configurações ficam somente no seu dispositivo e não são enviados aos nossos servidores para sincronização. Mesmo sem conta, os relatórios de falhas (seção 5), as estatísticas de uso agregadas (seção 6), os anúncios (seção 7) e as compras (seção 8) funcionam como descrito abaixo. Você pode desativar os relatórios de falhas e as estatísticas de uso em Configurações.</p>
 
 <h2>3. Conta opcional</h2>
-<p>Criar uma conta não é obrigatório; ela serve apenas para sincronizar e fazer backup do seu histórico de resoluções e das suas configurações entre dispositivos. Se você optar por criá-la, entra com Google ou Apple. Nesse caso, os seguintes dados são tratados:</p>
+<p>Criar uma conta não é obrigatório; ela existe apenas para sincronizar e fazer backup do seu histórico de resoluções e das suas configurações entre dispositivos. Se você optar por criá-la, faz login com Google ou Apple. Nesse caso, os seguintes dados são tratados:</p>
 <ul>
 <li>Identificador da conta (uid);</li>
-<li>O endereço de e-mail fornecido pelo provedor de login;</li>
-<li>O nome de exibição fornecido pelo provedor (se houver, opcional);</li>
-<li>Dados do aplicativo sincronizados: sessões de treino (nome, data de criação e de exclusão), registros de resoluções (tempo, situação de penalidade, embaralhamento, momento da resolução) e configurações sincronizadas.</li>
+<li>O e-mail informado pelo provedor de login;</li>
+<li>Perfil: nome de exibição (2 a 20 caracteres; no início, a primeira palavra do nome enviado pelo seu provedor ou, se não houver, um nome gerado; você pode alterá-lo quando quiser), o número do avatar integrado que você escolher e, se quiser, um país;</li>
+<li>Dados do aplicativo sincronizados: sessões de treino (nome, horário de criação e de exclusão), registros de resoluções (tempo, situação de penalidade, embaralhamento, horário da resolução) e configurações sincronizadas;</li>
+<li>Registro de aceite: a tela de login informa que continuar significa aceitar esta Política de Privacidade; a versão e o horário desse aviso são salvos no seu documento de usuário.</li>
 </ul>
-<p>Sua foto de perfil não é armazenada. O ano de nascimento que pedimos ao criar a conta não é salvo; ele é usado apenas para verificar o requisito de idade. Antes da criação da conta, é solicitado um consentimento explícito separado.</p>
+<p>Sua foto de perfil não é armazenada (o endereço de foto enviado pelo provedor é removido da conta). O aplicativo não pergunta nem armazena sua idade ou ano de nascimento. Seu perfil é visível somente para você; não há perfis públicos nem rankings.</p>
 
 <h2>4. Sincronização na nuvem e transferência internacional</h2>
-<p>Os serviços Firebase Authentication e Cloud Firestore do Google são usados para login e sincronização. Os servidores desses serviços podem estar fora da Turquia; assim, ao criar uma conta, seus dados podem ser transferidos para o exterior. Essa transferência se baseia no consentimento explícito que você dá ao criar a conta. Você pode excluir sua conta e seus dados na nuvem a qualquer momento (veja <a href="delete-account.html">Excluir conta</a>).</p>
+<p>Para login e sincronização são usados os serviços Firebase Authentication e Cloud Firestore do Google. Nosso banco de dados Cloud Firestore fica em Frankfurt (Alemanha, europe-west3). O Firebase Authentication, os demais serviços do Google descritos abaixo (Crashlytics, Analytics, AdMob) e o RevenueCat podem tratar dados em outros países, inclusive fora da Turquia e do Espaço Econômico Europeu; portanto, se você criar uma conta, seus dados podem ser transferidos para o exterior. Ao continuar na tela de login, você aceita esta política, incluindo essa transferência. Seus registros de resoluções são armazenados em lotes compactados; quando você exclui um registro, ele permanece na nuvem como marca de exclusão, para que seus outros dispositivos também possam removê-lo. Lotes diários antigos são reunidos em lotes mensais. Você pode excluir sua conta e seus dados na nuvem a qualquer momento (veja <a href="delete-account.html">Excluir conta</a>).</p>
 
 <h2>5. Relatórios de falhas (Crashlytics)</h2>
 <p>O aplicativo usa o Firebase Crashlytics para enviar apenas informações de falhas e diagnóstico básico. Nenhum identificador de conta ou outro identificador de usuário é anexado a esses relatórios. Você pode desativar isso a qualquer momento com a chave «Relatórios de falhas» nas Configurações do aplicativo; ao desativar, os relatórios ainda não enviados são excluídos.</p>
 
-<h2>6. Dados locais e backups</h2>
+<h2>6. Estatísticas de uso (Analytics)</h2>
+<p>O aplicativo usa o Firebase (Google) Analytics apenas para medição agregada: quais telas são abertas (início, aprender, praticar, minha página), lições abertas e concluídas, casos de algoritmos abertos, sessões do treinador (conjunto, número de perguntas e uma faixa de acertos), uso do solucionador (modo), o fato de uma resolução ter sido feita no cronômetro (o tempo não é enviado) e a abertura do embaralhamento diário ou do cubo livre. Não são enviados o identificador da conta, e-mail, nome de exibição nem tempo de resolução, nenhum identificador de usuário é atribuído e a coleta do ID de publicidade está desativada. O Google Analytics pode tratar ainda informações padrão do dispositivo, como país, modelo, sistema operacional e versão do aplicativo. Você pode desativar isso com a chave «Estatísticas de uso» em Configurações > Dados. Onde o consentimento é exigido, a coleta também depende da sua resposta no formulário de consentimento (UMP) exibido pelo aplicativo; até você responder, ela permanece desativada.</p>
+
+<h2>7. Anúncios</h2>
+<p>O aplicativo exibe anúncios em banner do Google AdMob somente na tela inicial e na lista da biblioteca de algoritmos. Não há anúncios no cronômetro, no reprodutor de lições, no solucionador nem nos treinadores, nem anúncios em tela cheia. Onde o consentimento é exigido, sua escolha é solicitada no formulário do Google (UMP) antes de qualquer pedido de anúncio; sem ele, nenhum anúncio é solicitado. Os pedidos de anúncio são marcados como não personalizados. Para exibir anúncios, o Google pode tratar seu endereço IP e identificadores do dispositivo conforme suas próprias políticas. Onde disponível, você pode reabrir suas opções de consentimento em Configurações > Anúncios > «Opções de privacidade de anúncios». Se você comprar o Pro sem anúncios (seção 8), os anúncios são desativados e o SDK de anúncios não é iniciado (somente a verificação de consentimento pode ser executada).</p>
+
+<h2>8. Compras (RevenueCat)</h2>
+<p>O Pro é uma compra única, sem anúncios, feita pelo Google Play ou pela App Store; nunca vemos seus dados de pagamento. Usamos o RevenueCat para verificar a compra e gerenciar o direito de remoção de anúncios. O RevenueCat recebe da loja as informações da compra e um identificador: o ID da sua conta, se você estiver logado, ou, caso contrário, um ID anônimo gerado por ele. O direito está vinculado à sua compra na loja, não a uma conta. O RevenueCat trata esses dados conforme sua própria política de privacidade.</p>
+
+<h2>9. Dados locais e backups</h2>
 <p>Seus registros de resoluções e suas configurações são mantidos no banco de dados local e no arquivo de preferências do seu dispositivo. Se o Backup Automático do sistema operacional (para sua conta Google) no Android ou o backup do iCloud no iOS estiver ativado, esses dados locais podem ser incluídos no backup do dispositivo, que está sujeito aos termos do Google ou da Apple. O aplicativo também permite exportar e importar seus dados como arquivo; o arquivo que você criar fica sob o seu controle.</p>
 
-<h2>7. Anúncios e terceiros</h2>
-<p>Atualmente não há anúncios no aplicativo e nenhum dado é tratado para fins publicitários. Além dos serviços Firebase mencionados acima (Authentication, Cloud Firestore, Crashlytics) e dos provedores de login (Google, Apple), não compartilhamos seus dados com nenhum terceiro.</p>
+<h2>10. Terceiros</h2>
+<p>Compartilhamos dados apenas com os prestadores de serviço necessários para os recursos acima: Google (Firebase Authentication, Cloud Firestore, Crashlytics, Analytics, AdMob, o formulário de consentimento e o login com Google), Apple (login com Apple) e RevenueCat (compras). Cada um trata os dados conforme seus próprios termos e política de privacidade. Não compartilhamos seus dados com mais ninguém.</p>
 
-<h2>8. Crianças</h2>
-<p>Pessoas com menos de 13 anos não podem criar uma conta. O uso sem conta está aberto a todos e, nesse modo, nenhum dado pessoal é coletado.</p>
+<h2>11. Crianças e idade</h2>
+<p>Pessoas com menos de 13 anos não podem criar uma conta. O aplicativo não pergunta sua idade. O uso sem conta é aberto a todos; nesse modo, nenhum dado de conta é coletado (as seções 5 a 8 continuam valendo).</p>
 
-<h2>9. Retenção e exclusão</h2>
-<p>Os dados da sua conta são mantidos até que você exclua a conta. Ao excluí-la, seus dados na nuvem e a conta são apagados. Os dados locais do dispositivo permanecem ou são apagados ao excluir a conta, conforme a sua escolha; desinstalar o aplicativo também os remove do dispositivo. Cópias em backups do dispositivo podem permanecer com o Google ou a Apple, conforme as regras de retenção deles. Os relatórios de falhas são mantidos pelo Firebase pelo prazo de retenção próprio dele.</p>
+<h2>12. Retenção e exclusão</h2>
+<p>Os dados da sua conta são mantidos até você excluí-la. A exclusão no aplicativo (Minha página → Conta → Excluir conta) pede que você faça login novamente com Google ou Apple; no login com Apple, o aplicativo também revoga o token de autorização da Apple. Em seguida, seus dados na nuvem (perfil, registros sincronizados e marcas de exclusão) e a conta são excluídos. Os dados locais do dispositivo permanecem ou são excluídos conforme sua escolha; desinstalar o aplicativo também os remove. Cópias em backups do dispositivo podem permanecer com o Google ou a Apple segundo suas próprias regras. Os relatórios de falhas e as estatísticas de uso não são vinculados à sua conta; eles, juntamente com os registros de anúncios e compras, são mantidos pelo Google, pelo RevenueCat e pelas lojas segundo suas próprias regras de retenção.</p>
 
-<h2>10. Seus direitos (art. 11 da KVKK turca)</h2>
+<h2>13. Seus direitos (art. 11 da KVKK turca)</h2>
 <p>De acordo com o artigo 11 da Lei turca de Proteção de Dados Pessoais n.º 6698, você tem o direito de saber se seus dados pessoais são tratados; de solicitar informações a respeito; de saber a finalidade do tratamento e se eles são usados de acordo com essa finalidade; de conhecer os terceiros, na Turquia ou no exterior, para os quais são transferidos; de solicitar a correção de dados incompletos ou incorretos; de solicitar a exclusão ou destruição; de solicitar que essas operações sejam notificadas aos terceiros para os quais os dados foram transferidos; de se opor a um resultado desfavorável decorrente de análise por sistemas automatizados; e de pleitear a reparação de danos causados por tratamento ilícito. Para solicitar, escreva para <a href="mailto:fluxifyinteractive@gmail.com">fluxifyinteractive@gmail.com</a>.</p>
 
-<h2>11. Alterações</h2>
+<h2>14. Alterações</h2>
 <p>Podemos atualizar esta política. O texto atual é publicado nesta página e a data de vigência é alterada.</p>
 </main>
 <footer>&copy; 2026 Fluxify Interactive</footer>
